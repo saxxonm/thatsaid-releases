@@ -6,6 +6,17 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.22</title>
+      <pubDate>Tue, 01 Dec 2026 19:38:34 GMT</pubDate>
+      <sparkle:version>20022</sparkle:version>
+      <sparkle:shortVersionString>2.0.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Meeting titles are smarter: internal meetings are now named &quot;Internal Planning&quot; or &quot;Project Sync&quot; with the topic instead of &quot;Customer Meeting&quot;, and your own company is never used as the customer. Set it under Settings &gt; My company.
+The mic indicator no longer flickers, and the audio engine no longer rebuilds in a loop.
+</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.22/Thatsaid-2.0.22.zip" sparkle:edSignature="qCzBBluxBYPtNhkjJiSou2P/8RgjKQHGQsfq9RSiKfExxR3btHtexYyJOOI+XuIclhi1djqWyp2uqafCC+8xCA==" length="28526726" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.21</title>
       <pubDate>Wed, 25 Nov 2026 22:48:08 GMT</pubDate>
       <sparkle:version>20021</sparkle:version>
