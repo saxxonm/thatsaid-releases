@@ -6,6 +6,17 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.24</title>
+      <pubDate>Tue, 01 Dec 2026 23:42:23 GMT</pubDate>
+      <sparkle:version>20024</sparkle:version>
+      <sparkle:shortVersionString>2.0.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Choose which days of the week to record, under Settings → Schedule. Round day buttons plus Every day, Weekdays and Weekends presets. Existing schedules stay on every day, so nothing changes until you pick otherwise. A window that starts at night still runs to its normal end time (for example Friday 10 PM to 6 AM keeps going until Saturday morning).
+Removed the “Everything runs on your own Macs” line from Settings → About.
+</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.24/Thatsaid-2.0.24.zip" sparkle:edSignature="dGam3u9o6+rCNGFOh7k+3sSs3fXOlz5iu/u+QgOAbYv7RbbjQvP8iD7Qr91p1k5oA8ajpCjIBQRC92IpqXcNAQ==" length="28549021" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.23</title>
       <pubDate>Tue, 01 Dec 2026 22:06:36 GMT</pubDate>
       <sparkle:version>20023</sparkle:version>
