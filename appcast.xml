@@ -6,6 +6,20 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.23</title>
+      <pubDate>Tue, 01 Dec 2026 22:06:36 GMT</pubDate>
+      <sparkle:version>20023</sparkle:version>
+      <sparkle:shortVersionString>2.0.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>New Dictation tab in Settings: hold-to-dictate, the hold key and Agent Dictation now live there instead of on the crowded Mode page.
+Cleaner Cloud buttons: Subscribe and Local only are the same size, Reset password and Sign out moved into an Account menu, and Retry only shows when something went wrong.
+Subscribed or restored on your iPhone? The Mac now notices on its own within about 90 seconds (and after wake or when the network returns), no need to reopen the app.
+Test (sandbox) purchases no longer unlock Cloud.
+Smarter meeting names: your own name is never used as the customer, and a meeting is only called a Customer Meeting when someone from that company is actually on the call. Internal account prep is named Internal Planning.
+</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.23/Thatsaid-2.0.23.zip" sparkle:edSignature="949+A9H+jlc61x/AqPIAYPxwFpXv+1WbZk1/tSjDkyQ52GamiZ9pPeLYulj1siEhsB6D6u15i3vSlZ4JTfCLCw==" length="28535735" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.22</title>
       <pubDate>Tue, 01 Dec 2026 19:38:34 GMT</pubDate>
       <sparkle:version>20022</sparkle:version>
