@@ -6,6 +6,18 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.26</title>
+      <pubDate>Tue, 08 Dec 2026 05:12:04 GMT</pubDate>
+      <sparkle:version>20026</sparkle:version>
+      <sparkle:shortVersionString>2.0.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Faster, more accurate speech recognition: Cohere Transcribe 2 Nano is now the default model. It runs entirely on your Mac and downloads once (about 530 MB) the first time you open this version.
+Parakeet is now optional. Keep it, add it or remove it any time in Settings, Transcription. If you already use Parakeet, it keeps working until Nano finishes downloading.
+Nano covers English plus 13 languages. If you speak another language, add Parakeet in Settings.
+</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.26/Thatsaid-2.0.26.zip" sparkle:edSignature="GLadbVP5yLgYwDRiE/vmhM+2SJCqQSV5B7AZIBaAX07rzgMNcTnjiT6hriCo8RxGeQv4Zm7frO4A4nEL2x8cDw==" length="29588315" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.25</title>
       <pubDate>Wed, 02 Dec 2026 15:37:42 GMT</pubDate>
       <sparkle:version>20025</sparkle:version>
