@@ -6,6 +6,19 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.32</title>
+      <pubDate>Wed, 23 Dec 2026 19:30:10 GMT</pubDate>
+      <sparkle:version>20032</sparkle:version>
+      <sparkle:shortVersionString>2.0.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Thatsaid 2.0.32
+
+- Fixed silent dictation pack installation on Macs without a Homebrew-installed zstd (the misleading &quot;could not be downloaded (HTTP -1)&quot; error).
+- The silent dictation pack now ships as gzip archives that every Mac can extract with no external tools.
+- Pack extraction failures now report the real cause in the UI and Activity Log.</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.32/Thatsaid-2.0.32.zip" sparkle:edSignature="MHMqJwMQ2jVNhPT+zHkamWOmEcwmUP3zxCse6llKAQzB8pTPmbwcMiVQZZwHt3/48IlRVbZSSbT171hvETqvBg==" length="29913087" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.31</title>
       <pubDate>Wed, 23 Dec 2026 18:09:34 GMT</pubDate>
       <sparkle:version>20031</sparkle:version>
