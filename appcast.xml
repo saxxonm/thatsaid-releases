@@ -6,6 +6,27 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.30</title>
+      <pubDate>Wed, 23 Dec 2026 14:34:52 GMT</pubDate>
+      <sparkle:version>20030</sparkle:version>
+      <sparkle:shortVersionString>2.0.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>## Silent Dictation setup fixes
+
+- **Reliable pack download**: the silent-dictation pack installer now verifies HTTP status, Content-Length, on-disk size and SHA-256 before extracting, retries transient failures with backoff, and re-verifies key files after extraction. A truncated download no longer ends setup with an opaque &quot;wrong size&quot; error.
+- **One clear error**: a pack failure is shown once, with expected-vs-actual details in the log, instead of duplicated &quot;wrong size&quot; alerts.
+- **Camera permission done right**: a new &quot;Allow camera access&quot; action requests permission on your tap and registers thatsaid in the Camera pane even if the pack failed; authorized / not asked / denied / restricted states are distinguished and refresh when you return from System Settings. No camera capture during setup.
+- **Onboarding**: new opt-in Silent Dictation step (what it is, privacy, download size — skippable) and a camera row in the permissions checklist. Voice onboarding is never blocked.
+- **Clearer status**: the ready line now reads &quot;Voice dictation is ready.&quot; so it can&#x27;t be mistaken for silent-dictation readiness.
+
+## Device warning fix
+
+- Recording on this Mac alone no longer shows &quot;2 devices recording&quot;. Multi-device messages now appear only when the server reports real peer devices, with accurate wording for more than two devices.
+
+Silent dictation remains opt-in (beta): camera only while you hold the dictation key, frames never leave this Mac, never saved. Default audio dictation and 24×7 listening are unchanged.</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.30/Thatsaid-2.0.30.zip" sparkle:edSignature="N1ve+6Uu2jmpRUiymLmJwXXIA2nUexpQfltlsHorN3C5BmZ+SA5OipQb0Iltqohv92lpCDCnXUgbQHzlOcliAQ==" length="29900466" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.29</title>
       <pubDate>Wed, 23 Dec 2026 13:47:20 GMT</pubDate>
       <sparkle:version>20029</sparkle:version>
