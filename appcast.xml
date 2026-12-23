@@ -6,6 +6,19 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.33</title>
+      <pubDate>Wed, 23 Dec 2026 20:09:21 GMT</pubDate>
+      <sparkle:version>20033</sparkle:version>
+      <sparkle:shortVersionString>2.0.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Thatsaid 2.0.33
+
+- Silent dictation (beta): the local engine now actually starts — the bundle identity check rejected every launch since 2.0.29. Verified end to end: pack install, then engine ready.
+- Camera permission: when System Settings → Camera lists no thatsaid, the setup card now offers &quot;Reset and ask again&quot; (resets only thatsaid&#x27;s own camera record, then asks again).
+- Pack installs no longer leave a failed download&#x27;s archive behind to be moved into the pack directory later.</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.33/Thatsaid-2.0.33.zip" sparkle:edSignature="9bCIdN6WuNhwED+KZt1HvEmHYMw99efqXOVkNoO6r7IULomCnQsav7PV58NMvAXpbWg9lWCgiNszEcg2YgPCDg==" length="29916966" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.32</title>
       <pubDate>Wed, 23 Dec 2026 19:30:10 GMT</pubDate>
       <sparkle:version>20032</sparkle:version>
