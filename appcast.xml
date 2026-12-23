@@ -6,6 +6,15 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.34</title>
+      <pubDate>Wed, 23 Dec 2026 20:26:42 GMT</pubDate>
+      <sparkle:version>20034</sparkle:version>
+      <sparkle:shortVersionString>2.0.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Thatsaid 2.0.34</li></ul>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.34/Thatsaid-2.0.34.zip" sparkle:edSignature="kFLafoV1sTiEoPdAgv8qdmBPXVQxPqtzEeI5hf5bDgsXi5xzTQeC4xzJCAMGXujoIfmmcPDq3ht1sh5KHe4HAQ==" length="29921481" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.33</title>
       <pubDate>Wed, 23 Dec 2026 20:09:21 GMT</pubDate>
       <sparkle:version>20033</sparkle:version>
