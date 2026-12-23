@@ -6,6 +6,15 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.31</title>
+      <pubDate>Wed, 23 Dec 2026 18:09:34 GMT</pubDate>
+      <sparkle:version>20031</sparkle:version>
+      <sparkle:shortVersionString>2.0.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Silence-window diagnostics. When the end prompt shows, or a session ends on silence, the activity log now records what the mixer and mic were seeing (levels and feed decisions, numbers only). VAD and live-transcription failures are logged (rate-limited) instead of passing silently. A failed live transcription no longer counts as &quot;no words&quot;: it keeps the burst&#x27;s speech credit instead of advancing the silence clock. Popup timing and silence-timeout behavior are unchanged.</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.31/Thatsaid-2.0.31.zip" sparkle:edSignature="6Iqum1ODL+Qccr6npp/yDVb1tGzu+pK0WN7IQa88I8FiTaQmbEsSwvhlg+vRSj6m6qtCBhEwT0ZxsyjSTXSTCA==" length="29907811" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.30</title>
       <pubDate>Wed, 23 Dec 2026 14:34:52 GMT</pubDate>
       <sparkle:version>20030</sparkle:version>
