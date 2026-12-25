@@ -6,6 +6,22 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.35</title>
+      <pubDate>Fri, 25 Dec 2026 13:28:24 GMT</pubDate>
+      <sparkle:version>20035</sparkle:version>
+      <sparkle:shortVersionString>2.0.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;Cross-device sync, fixed:&lt;/b&gt; the meeting&#x27;s finished summary, transcript, speakers and action items from the recording device now reach every device — including summaries completed after the first upload. Simultaneous uploads from two devices take turns and never overwrite newer details.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Library:&lt;/b&gt; recordings in progress (recording or processing) now show in the library list with a live timer.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Recording pill:&lt;/b&gt; the elapsed-time digits are fixed-width and never reflow while ticking.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Settings:&lt;/b&gt; the window is resizable and keeps its classic size by default.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Onboarding:&lt;/b&gt; the privacy step now describes optional Cloud Sync accurately instead of &quot;No cloud. No account.&quot;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Meetings:&lt;/b&gt; rows open with a single click.&lt;/li&gt;
+&lt;/ul&gt;</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.35/Thatsaid-2.0.35.zip" sparkle:edSignature="S2qdVkX4ygohEGUqsPGtb2pT6Nz03BTNMhAGdK3hhwWCpCMBtiHHabkVvk/XvIo0DM2cciUk4Z1T3Q9vl6oUAQ==" length="29944297" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.34</title>
       <pubDate>Wed, 23 Dec 2026 20:26:42 GMT</pubDate>
       <sparkle:version>20034</sparkle:version>
