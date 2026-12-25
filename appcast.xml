@@ -6,6 +6,21 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.37</title>
+      <pubDate>Fri, 25 Dec 2026 23:14:13 GMT</pubDate>
+      <sparkle:version>20037</sparkle:version>
+      <sparkle:shortVersionString>2.0.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Thatsaid 2.0.37
+
+- Silent dictation (Speechless): camera-based lip-reading dictation now works across every dictation mode, including agent dictation and Cue.
+- Codync bots join the agent-dictation send targets, with a redesigned Liquid Glass review popup (compact glass card with phase aura).
+- Cue desktop agent: control your Mac by voice (Ctrl+Space) — apps, web, files, calendar, timers — with local-model support and multiple server profiles (Splash, Ollama, LM Studio, …).
+- Safer agent: code-level confirmation for send/pay/delete actions and on-device memory that never leaves your Mac.
+</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.37/Thatsaid-2.0.37.zip" sparkle:edSignature="e6mlg3Jr8Stwz97kxNp+g4EBDKu0dvFPHmU1I+lusksp9tddOZ/4NnAK8QiWRf3BMYgsLkpBZA5nqlNF5d+8Aw==" length="30552808" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.36</title>
       <pubDate>Fri, 25 Dec 2026 17:14:23 GMT</pubDate>
       <sparkle:version>20036</sparkle:version>
