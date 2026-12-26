@@ -6,6 +6,19 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.38</title>
+      <pubDate>Sat, 26 Dec 2026 15:27:24 GMT</pubDate>
+      <sparkle:version>20038</sparkle:version>
+      <sparkle:shortVersionString>2.0.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>thatsaid 2.0.38
+
+- Codync bots: the picker no longer lists thread sub-agents or group chats (the repeated &quot;MBP&quot; rows); only real standalone bots are selectable, and your saved default loads as soon as Settings opens.
+- Settings: every description is now one concise line, with the full details on a hoverable info icon (VoiceOver-readable) — the window is much tidier across all tabs.
+- Custom keyboard shortcuts: Left Option + Left Command and other modifier chords record reliably, in both press orders, with regression-test coverage.</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.38/Thatsaid-2.0.38.zip" sparkle:edSignature="5PLOhXCh2Sw/8WJt0ZIuawQaJV4JG/CwXTyyDuRQxZnpo16emkRtrBS7MckIlbQQx93g2HmK4SeveElbA3AIBA==" length="30574697" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.37</title>
       <pubDate>Fri, 25 Dec 2026 23:14:13 GMT</pubDate>
       <sparkle:version>20037</sparkle:version>
