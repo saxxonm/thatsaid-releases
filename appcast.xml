@@ -6,6 +6,19 @@
     <description>Thatsaid updates</description>
     <language>en</language>
     <item>
+      <title>Thatsaid 2.0.41</title>
+      <pubDate>Wed, 30 Dec 2026 15:41:04 GMT</pubDate>
+      <sparkle:version>20041</sparkle:version>
+      <sparkle:shortVersionString>2.0.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<pre>Thatsaid 2.0.41
+
+- Start Listening now begins recording immediately, even outside the scheduled window, and stays on until you pause.
+- Scheduled listening continues to follow your recording hours.
+- Restored the automatic-save minimum to 180 seconds of detected speech.</pre>]]></description>
+      <enclosure url="https://github.com/saxxonm/thatsaid-releases/releases/download/v2.0.41/Thatsaid-2.0.41.zip" sparkle:edSignature="+tFCg2UfxGONQznF48lKNCmAKRLfdgMzBBJThxH4AQ4Svfe/c/RfHC+yjhYQEAr9afpGjEUYMnEN7VG9dio6Bg==" length="30716782" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Thatsaid 2.0.40</title>
       <pubDate>Wed, 30 Dec 2026 14:44:31 GMT</pubDate>
       <sparkle:version>20040</sparkle:version>
